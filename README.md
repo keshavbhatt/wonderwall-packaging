@@ -15,6 +15,9 @@ keep what you like, and let a new wallpaper arrive every few minutes or at set t
 </p>
 
 <!-- screenshots:lead:begin -->
+![Thousands of 4K wallpapers](screenshots/store/01-discover.png)
+
+<p align="center">Discover the top, the latest and the trending 4K wallpapers of the day, the week or the month, with the size on every one.</p>
 <!-- screenshots:lead:end -->
 
 ## Install
@@ -78,6 +81,11 @@ Coming from WonderWall 8? Your settings, saved searches and library come along b
 ## Screenshots
 
 <!-- screenshots:begin -->
+| | |
+|---|---|
+| ![See every detail before you set it](screenshots/store/02-viewer.png)<br>Open any wallpaper full size with its colours and tags, browse the rest from the strip below, and find similar ones. | ![Find wallpapers by colour](screenshots/store/03-colour.png)<br>Search wallpapers by colour, size and shape, only those that fit your screen, and save a search to come back to. |
+| ![Set it on every screen](screenshots/store/04-set.png)<br>Set a wallpaper on the desktop, the lock screen or both, on every screen, one screen, or as one picture across all of them. | ![A new wallpaper by itself](screenshots/store/05-auto-change.png)<br>Auto change: a new wallpaper every so often or at set times, from your library, your favourites, a folder or a search. |
+| ![Your wallpapers, offline](screenshots/store/06-library.png)<br>Every wallpaper you downloaded in one offline library, newest first. Light and dark follow your desktop. | |
 <!-- screenshots:end -->
 
 ## Help
