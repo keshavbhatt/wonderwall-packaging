@@ -1,50 +1,87 @@
-# WonderWall distributable:
-Different installable packages for [Wonderwall application](https://snapcraft.io/wonderwall)
+<p align="center"><img src="icon.png" alt="WonderWall" width="128"></p>
 
-## Latest Release Wonderwall:
-Check the [Latest release page](https://github.com/keshavbhatt/WonderWall-Packaging/releases/latest) for Download Links.
+# WonderWall: 4K wallpapers for Linux and Windows, set and changed by themselves
 
-## Stores links and install instructions for wonderwall:
+WonderWall is a wallpaper app that finds HD, 4K, ultra HD and 8K wallpapers, sets them as your
+desktop background and lock screen, and changes them by itself. A wallpaper downloader, a
+wallpaper changer and a wallpaper manager in one window: browse, search by color, size or shape,
+keep what you like, and let a new wallpaper arrive every few minutes or at set times of the day.
 
-* [Microsoft Windows store](https://www.microsoft.com/en-us/p/wonderwall-wallpaper-manager/9ngnl36nr0ft)
-	
-	`install using windows app store`	
+<p align="center">
+  <a href="https://snapcraft.io/wonderwall"><img src="screenshots/badges/snap-store.png" alt="Get it from the Snap Store" height="56"></a>
+  <a href="https://flathub.org/apps/com.ktechpit.wonderwall"><img src="screenshots/badges/flathub.png" alt="Get it on Flathub" height="56"></a>
+  <a href="https://apps.microsoft.com/detail/9NGNL36NR0FT"><img src="screenshots/badges/microsoft-store.png" alt="Get it from Microsoft" height="56"></a>
+  <a href="https://aur.archlinux.org/packages/wonderwall"><img src="screenshots/badges/aur.png" alt="Get it from the AUR" height="56"></a>
+</p>
 
-* [Linux Snapcraft store](https://snapcraft.io/wonderwall)
-	
-	`snap install wonderwall`
+<!-- screenshots:lead:begin -->
+<!-- screenshots:lead:end -->
 
-* [Linux Flathub store](https://flathub.org/apps/details/com.ktechpit.wonderwall)
-	
-	`flatpak install flathub com.ktechpit.wonderwall`
+## Install
 
-* [Arch Linux AUR](https://aur.archlinux.org/packages/wonderwall/)
-	
-	`yay -S wonderwall`
+### Snap Store
 
-* [Other Downoad options including AppImage can be found in Release page](https://github.com/keshavbhatt/WonderWall-Packaging/releases/latest)
+On Ubuntu and on any distribution with [snap](https://snapcraft.io/docs/installing-snapd):
 
-## WonderWall is a Powerful Desktop Wallpaper manager for Linux and Windows Desktop
+```sh
+sudo snap install wonderwall
+```
 
-Wonderwall is a desktop wallpaper downloader/manager utility that allows you to browse download and apply wallpaper from huge collection of wallpapers.
+### Flathub
 
-Feature included are:
+On any distribution with [Flatpak](https://flathub.org/setup):
 
--   Search wallpaper using Colors, Tags, Categories, Resolution, Popularity, Views, Rating etc with the powerful filter tools.
--   Crop/Scale Downloaded wallpaper to make it fit into your Screen Resolution.
--   Browse through the world's largest collection of online 4k and Ultra HD Wallpapers.
--   Maintains Download Library.
--   Supports major desktop environments - windows, cinnamon, deepin, lxqt, mate, pantheon, kde-plasma-5, unity, xfce4 and even FEH and WAL are added as supported backends.
+```sh
+flatpak install flathub com.ktechpit.wonderwall
+```
 
-Keywords : обои на стену
+### Microsoft Store
 
-**Downloaded wallpaper location:**
+On Windows 10 and 11, from the [Microsoft Store](https://apps.microsoft.com/detail/9NGNL36NR0FT).
 
-Download location is browsable from settings. Click "Open" button in wallpaper download location settings section.
+### Arch Linux
 
-**Wonderwall Screenshots (version 7.0) Linux:**
+From the [AUR](https://aur.archlinux.org/packages/wonderwall), with your AUR helper:
 
-![Wonderwall wallpaper manager main screen](https://i1.wp.com/www.ktechpit.com/wp-content/uploads/2021/06/ksnip_20210626-122631.jpg)
-![Wonderwall wallpaper manager walpaper categories](https://i1.wp.com/www.ktechpit.com/wp-content/uploads/2021/06/ksnip_20210626-122946.jpg)
-![Wonderwall wallpaper manager settings dialog](https://i2.wp.com/www.ktechpit.com/wp-content/uploads/2021/06/ksnip_20210626-123143.jpg)
-![Wonderwall wallpaper manager filters widget](https://i0.wp.com/www.ktechpit.com/wp-content/uploads/2021/06/ksnip_20210626-123239.jpg)
+```sh
+yay -S wonderwall
+```
+
+Then start WonderWall from the applications menu, or run `wonderwall`. The Snap Store, Flathub
+and the Microsoft Store keep it up to date by themselves.
+
+## Features
+
+- **Find wallpapers:** the top, latest, hot and random wallpapers, and only those that fit your
+  screen. Search by words and tags, by color, by resolution from HD and Full HD to QHD, 4K and
+  8K, and by aspect ratio for wide, ultrawide, dual monitor and phone screens. General, anime
+  and people wallpapers, a search history and saved searches.
+- **Similar wallpapers** from any picture; a click on one of its colors or tags searches for more.
+- **See every wallpaper whole:** a full screen viewer with a thumbnail strip, zoom up to 800%,
+  details, colors and tags, and a slideshow at the speed you pick. A click hides the controls
+  and leaves only the picture.
+- **Set it the way your desktop allows:** fill, fit, stretch, center, tile or span, on the
+  desktop, the lock screen or both. A different wallpaper on each screen, or one picture across
+  two. Crop to the shape of your screen first, and Undo brings back the wallpaper you had.
+- **Auto change:** a new wallpaper every minute, every few hours, once a day or at up to four
+  set times of the day, from your library, your favorites, a collection, a folder, or an online
+  search that downloads new wallpapers as it goes. It runs from the tray while the window is
+  closed and starts at login.
+- **Your collection:** downloads in full resolution to a library that works offline, favorites
+  and collections, saved searches and the wallpapers you opened lately, all on your computer.
+- **Light and dark**, twelve app colors and a larger text size; keyboard shortcuts throughout.
+- **Every desktop:** KDE Plasma, GNOME, Xfce, Cinnamon, MATE, LXQt, Budgie, COSMIC, Deepin,
+  Pantheon, Unity, Hyprland and Sway, with feh and pywal, on X11 and Wayland, and Windows.
+
+Coming from WonderWall 8? Your settings, saved searches and library come along by themselves.
+
+## Screenshots
+
+<!-- screenshots:begin -->
+<!-- screenshots:end -->
+
+## Help
+
+- [What is new](CHANGELOG.md)
+- Found a bug or miss something? [Open an issue](https://github.com/keshavbhatt/WonderWall-Packaging/issues),
+  or use Report a problem in the app's menu.
