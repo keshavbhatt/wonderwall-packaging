@@ -83,5 +83,5 @@ Coming from WonderWall 8? Your settings, saved searches and library come along b
 ## Help
 
 - [What is new](CHANGELOG.md)
-- Found a bug or miss something? [Open an issue](https://github.com/keshavbhatt/WonderWall-Packaging/issues),
+- Found a bug or miss something? [Open an issue](https://github.com/keshavbhatt/wonderwall-packaging/issues),
   or use Report a problem in the app's menu.
