@@ -12,6 +12,7 @@ keep what you like, and let a new wallpaper arrive every few minutes or at set t
   <a href="https://flathub.org/apps/com.ktechpit.wonderwall"><img src="screenshots/badges/flathub.png" alt="Get it on Flathub" height="56"></a>
   <a href="https://apps.microsoft.com/detail/9NGNL36NR0FT"><img src="screenshots/badges/microsoft-store.png" alt="Get it from Microsoft" height="56"></a>
   <a href="https://aur.archlinux.org/packages/wonderwall"><img src="screenshots/badges/aur.png" alt="Get it from the AUR" height="56"></a>
+  <a href="https://github.com/keshavbhatt/wonderwall-packaging/releases/latest"><img src="screenshots/badges/appimage.png" alt="Download as an AppImage" height="56"></a>
 </p>
 
 <!-- screenshots:lead:begin -->
@@ -49,6 +50,19 @@ From the [AUR](https://aur.archlinux.org/packages/wonderwall), with your AUR hel
 ```sh
 yay -S wonderwall
 ```
+
+### AppImage
+
+Without any of these, download the AppImage, `wonderwall-<version>-x86_64.AppImage`, from the
+[latest release](https://github.com/keshavbhatt/wonderwall-packaging/releases/latest), then:
+
+```sh
+chmod +x wonderwall-*-x86_64.AppImage
+./wonderwall-*-x86_64.AppImage
+```
+
+It runs on distributions from 2022 on (x86_64) and needs nothing installed. It does not update
+itself: download the new file when a release appears.
 
 Then start WonderWall from the applications menu, or run `wonderwall`. The Snap Store, Flathub
 and the Microsoft Store keep it up to date by themselves.
