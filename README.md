@@ -84,7 +84,7 @@ Coming from WonderWall 8? Your settings, saved searches and library come along b
 | | |
 |---|---|
 | ![See every detail before you set it](screenshots/store/02-viewer.png)<br>Open any wallpaper full size with its colours and tags, browse the rest from the strip below, and find similar ones. | ![Find wallpapers by colour](screenshots/store/03-colour.png)<br>Search wallpapers by colour, size and shape, only those that fit your screen, and save a search to come back to. |
-| ![Set it on every screen](screenshots/store/04-set.png)<br>Set a wallpaper on the desktop, the lock screen or both, on every screen, one screen, or as one picture across all of them. | ![A new wallpaper by itself](screenshots/store/05-auto-change.png)<br>Auto change: a new wallpaper every so often or at set times, from your library, your favourites, a folder or a search. |
+| ![Set it on every screen](screenshots/store/04-set.png)<br>Set a wallpaper on every screen, on one screen, or as one picture across all of them, in the fit you choose, and undo it in one click. | ![A new wallpaper by itself](screenshots/store/05-auto-change.png)<br>Auto change: a new wallpaper every so often or at set times, from your library, your favourites, a folder or a search. |
 | ![Your wallpapers, offline](screenshots/store/06-library.png)<br>Every wallpaper you downloaded in one offline library, newest first. Light and dark follow your desktop. | |
 <!-- screenshots:end -->
 

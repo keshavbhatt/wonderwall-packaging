@@ -17,8 +17,16 @@ WonderWall, rebuilt: faster, lighter, and with its own screens.
   where the desktop allows. Undo after each change.
 - Auto change at set times of the day or every few minutes, from your library, favourites, a
   collection, a folder or an online search, also while the window is closed.
-- A full view with details, colours, similar wallpapers, a slideshow and crop.
-- Light and dark looks, an app colour, and a larger text size.
+- A full view with details, colours, similar wallpapers, a slideshow and crop, a strip of
+  thumbnails to move through the rest, and a click that hides everything but the picture.
+- Select several wallpapers to download them or add them to favourites together.
+- Open a wallpaper by dropping or pasting its link.
+- Delete from the library puts wallpapers in the trash, with Undo.
+- The tray icon keeps auto change at hand: next, previous and pause. WonderWall can start with
+  your computer.
+- Light and dark looks, an app colour, a larger text size, and keyboard shortcuts for the
+  everyday actions.
+- An AppImage again, for distributions without the Snap Store or Flathub.
 
 ### Changed
 - Starts in a moment and uses far less memory.
